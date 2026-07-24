@@ -1,0 +1,35 @@
+/* type element selector */
+p{
+    color: red;
+}
+
+
+/* descendant selector */
+p i{
+    color: blue;
+}
+
+/* universal selector */
+*{
+    background-color: yellow;
+}
+
+/* id selectors */
+#scroll{
+    background-color: lightgray;
+}
+
+/* child selector */
+div>p{
+    background-color: lightblue;    
+} 
+
+/* group selector */
+h1,h2{
+    color: green;
+}
+
+/* class selector */
+.color-text{
+    background-color: lightgreen;
+}

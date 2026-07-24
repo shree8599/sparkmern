@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .form-container {
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ccc;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 90%;
+            max-width: 900px;
+        }
+        .form-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: underline;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #777;
+            padding: 8px;
+            font-size: 14px;
+        }
+        .label-cell {
+            font-weight: bold;
+            width: 15%;
+        }
+        .input-cell {
+            width: 35%;
+        }
+        input[type="text"], input[type="email"], input[type="date"], select {
+            width: 95%;
+            padding: 4px;
+            border: 1px solid #aaa;
+            box-sizing: border-box;
+        }
+        input[type="text"]::placeholder, input[type="email"]::placeholder {
+            color: #999;
+        }
+        .radio-group {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        .submit-cell {
+            text-align: center;
+            padding: 10px;
+        }
+        button {
+            padding: 4px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <div class="form-title">Registration Form</div>
+    <form>
+        <table>
+            <!-- Row 1: Student Name -->
+            <tr>
+                <td class="label-cell">Student Name</td>
+                <td class="input-cell" colspan="3">
+                    <div style="display: flex; gap: 10px;">
+                        <input type="text" placeholder="First Name" style="width: 33%;">
+                        <input type="text" placeholder="Middle Name" style="width: 33%;">
+                        <input type="text" placeholder="Last Name" style="width: 33%;">
+                    </div>
+                </td>
+            </tr>
+            
+            <!-- Row 2: Father's & Mother's Name -->
+            <tr>
+                <td class="label-cell">Father's Name</td>
+                <td class="input-cell"><input type="text" placeholder="Enter your father's Name"></td>
+                <td class="label-cell">Mother's Name</td>
+                <td class="input-cell"><input type="text" placeholder="Enter your Mother's Name"></td>
+            </tr>
+            
+            <!-- Row 3: DOB & Gender -->
+            <tr>
+                <td class="label-cell">Date of Birth</td>
+                <td class="input-cell"><input type="date"></td>
+                <td class="label-cell">Gender</td>
+                <td class="input-cell">
+                    <div class="radio-group">
+                        <label>Male <input type="radio" name="gender" value="male"></label>
+                        <label>Female <input type="radio" name="gender" value="female"></label>
+                    </div>
+                </td>
+            </tr>
+            
+            <!-- Row 4: Category & Handicapped -->
+            <tr>
+                <td class="label-cell">Category</td>
+                <td class="input-cell">
+                    <div class="radio-group">
+                        <label>Gen <input type="radio" name="category" value="gen"></label>
+                        <label>OBC <input type="radio" name="category" value="obc"></label>
+                        <label>SC/ST <input type="radio" name="category" value="sc_st"></label>
+                    </div>
+                </td>
+                <td class="label-cell">Handicapped</td>
+                <td class="input-cell">
+                    <div class="radio-group">
+                        <label>Yes <input type="radio" name="handicapped" value="yes"></label>
+                        <label>No <input type="radio" name="handicapped" value="no"></label>
+                    </div>
+                </td>
+            </tr>
+            
+            <!-- Row 5: Ex-Serviceman & EWS -->
+            <tr>
+                <td class="label-cell">Ex-Serviceman</td>
+                <td class="input-cell">
+                    <div class="radio-group">
+                        <label>Yes <input type="radio" name="ex_serviceman" value="yes"></label>
+                        <label>No <input type="radio" name="ex_serviceman" value="no"></label>
+                    </div>
+                </td>
+                <td class="label-cell">EWS</td>
+                <td class="input-cell">
+                    <div class="radio-group">
+                        <label>Yes <input type="radio" name="ews" value="yes"></label>
+                        <label>No <input type="radio" name="ews" value="no"></label>
+                    </div>
+                </td>
+            </tr>
+            
+            <!-- Row 6: Email & Mobile -->
+            <tr>
+                <td class="label-cell">Email ID</td>
+                <td class="input-cell"><input type="email"></td>
+                <td class="label-cell">Mobile No.</td>
+                <td class="input-cell"><input type="text"></td>
+            </tr>
+            
+            <!-- Row 7: State & City -->
+            <tr>
+                <td class="label-cell">State</td>
+                <td class="input-cell">
+                    <select>
+                        <option>Select any One</option>
+                    </select>
+                </td>
+                <td class="label-cell">City</td>
+                <td class="input-cell">
+                    <select>
+                        <option>Select any One</option>
+                    </select>
+                </td>
+            </tr>
+            
+            <!-- Row 8: Photo & Signature -->
+            <tr>
+                <td class="label-cell">Upload Photo</td>
+                <td class="input-cell"><input type="file"></td>
+                <td class="label-cell">Upload Signature</td>
+                <td class="input-cell"><input type="file"></td>
+            </tr>
+            
+            <!-- Row 9: Submit Button -->
+            <tr>
+                <td colspan="4" class="submit-cell">
+                    <button type="submit">Submit</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+</body>
+</html>

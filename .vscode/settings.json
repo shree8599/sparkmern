@@ -1,0 +1,4 @@
+{
+    "chat.editor.claude.preferAgentHost": true,
+    "github.copilot.completions.chat.enabled": true
+}
