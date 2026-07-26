@@ -6,31 +6,220 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script src="asyncnawait.js"></script>
   </head>
-  <body>
-    <h1 class="text-5xl font-bold underline w-full bg-blue-500">
-      Hello world!
-    </h1>
-<div class="mb-3">
-  <label for="formFile" class="form-label">Default file input example</label>
-  <input class="form-control" type="file" id="formFile">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    .love {
+      background-image: url(./HTML/a-handmade-love-letter-with-space-for-text-photo.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .img {
+      border-radius: 50px;
+    }
+
+    .card-body {
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .card {
+      border-radius: 22px;
+      overflow: hidden;
+      border: none;
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.22);
+      min-width: 260px;
+    }
+
+    .card-img-top {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .btn-primary {
+      background: #ff5a84;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background: #ff3f69;
+    }
+
+    .cards-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.25rem;
+      width: 100%;
+      max-width: 1320px;
+    }
+
+    @media (max-width: 992px) {
+      .card {
+        width: calc(50% - 1.25rem);
+      }
+
+      .card-img-top {
+        height: 240px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 100%;
+      }
+
+      .cards-wrapper {
+        gap: 1rem;
+      }
+
+      .card-body {
+        padding: 18px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .love {
+        padding: 1.5rem 0.75rem;
+      }
+
+      .card-img-top {
+        height: 220px;
+      }
+
+      figure {
+        margin-bottom: 1.5rem;
+      }
+
+      .card-body {
+        padding: 16px;
+      }
+    }
+  </style>
+  <body class="love">
+    <figure class="text-center">
+  <blockquote class="blockquote">
+    <p>“Moments worth repeating, forever.”</p>
+    
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    Made with Love ❤️
+  </figcaption>
+</figure>
+
+
+    <div class="cards-wrapper">
+    <div class="card" style="width: 18rem;">
+  <img src="./HTML/us1.jpeg" class="card-img-top" alt="...">
+  <div class="card-body background-color: transparent">
+    <h5 class="card-title">Your smile is my favorite sunrise</h5>
+    <p class="card-text">Every glance from you turns ordinary moments into magic.</p>
+    <a href="#" class="btn btn-primary">Celebrate love</a>
+  </div>
 </div>
-<div class="mb-3">
-  <label for="formFileMultiple" class="form-label">Multiple files input example</label>
-  <input class="form-control" type="file" id="formFileMultiple" multiple>
+
+
+ <div class="card" style="width: 18rem;">
+  <img src="./HTML/us2.jpeg" class="card-img-top" alt="...">
+  <div class="card-body ">
+    <h5 class="card-title">Every heartbeat echoes your name</h5>
+    <p class="card-text">Your love is the melody that brightens my world.</p>
+    <a href="#" class="btn btn-primary">Feel the love</a>
+  </div>
 </div>
-<div class="mb-3">
-  <label for="formFileDisabled" class="form-label">Disabled file input example</label>
-  <input class="form-control" type="file" id="formFileDisabled" disabled>
+
+
+ <div class="card" style="width: 18rem;">
+  <img src="./HTML/us3.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">I fall in love with you again and again</h5>
+    <p class="card-text">Your presence makes each day feel beautifully new.</p>
+    <a href="#" class="btn btn-primary">Hold close</a>
+  </div>
 </div>
-<div class="mb-3">
-  <label for="formFileSm" class="form-label">Small file input example</label>
-  <input class="form-control form-control-sm" id="formFileSm" type="file">
+
+
+
+<div class="card" style="width: 18rem;">
+  <img src="./HTML/us4.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">You are my sweetest daydream</h5>
+    <p class="card-text">A quiet moment with you is pure magic.</p>
+    <a href="#" class="btn btn-primary">Stay enchanted</a>
+  </div>
 </div>
-<div>
-  <label for="formFileLg" class="form-label bg-blue-400">Large file input example</label>
-  <input class="form-control form-control-lg" id="formFileLg" type="file">
+
+
+<div class="card" style="width: 18rem;">
+  <img src="./HTML/us9.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Together, we create forever</h5>
+    <p class="card-text">Side by side, every chapter grows more beautiful.</p>
+    <a href="#" class="btn btn-primary">Write more</a>
+  </div>
 </div>
-hi
+<div class="card" style="width: 18rem;">
+  <img src="./HTML/us6.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">My heart beats in your rhythm</h5>
+    <p class="card-text">Your love is the pulse that keeps me alive.</p>
+    <a href="#" class="btn btn-primary">Listen close</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./HTML/us7.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">In your arms I find peace</h5>
+    <p class="card-text">Every moment with you feels safe and beautiful.</p>
+    <a href="#" class="btn btn-primary">Hold me</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./HTML/us8.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">You make ordinary days shine</h5>
+    <p class="card-text">With you, every little thing becomes unforgettable.</p>
+    <a href="#" class="btn btn-primary">Keep shining</a>
+  </div>
+</div>
+</div>
+
+  <script>
+    document.querySelectorAll('a').forEach(function(anchor) {
+      anchor.addEventListener('click', function(event) {
+        event.preventDefault();
+        alert('I love you alot Puru❤️❤️❤️❤️');
+      });
+    });
+  </script>
   </body>
 </html>
